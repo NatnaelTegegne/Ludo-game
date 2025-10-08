@@ -1,0 +1,23 @@
+ s1 LUDO GAME IN PYTHON
+- done by Addis Ababa Institute of technology Section 1 students
+
+How to play the game 
+
+The playing rules are the same just like we play in real time ludo.
+ Here at first, the user has to select players i.e either human or computer. 
+After selecting human, the player has to enter details such as name and select color(red, green, yellow and blue).
+the player can also start the game within two players if he/she wants.
+
+After starting the game, a console based ludo board appears, other rules are the same.
+ First, the computer or the player has to roll the dice.
+ The main thing in this console based game is that the player just has to press “Enter Key” to roll the dice.
+ At the top of the board, it displays a dice with the number. The system keeps on rolling until there’s a possible pawn to move.
+ All the game movements are performed automatically.
+
+Group Members 
+Natnael Tegegne UGR/3650/16
+Matiyas Mulu   UGR/1301/16
+Naomi Tilahun  UGR/8935/16
+Mahlet Wesenu UGR/3585/16 
+Petrps abebe  UGR/2668/16
+Hire Bikila   UGR/8021/16
